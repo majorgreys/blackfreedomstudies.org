@@ -17,3 +17,6 @@ public/assets
 .beads-credential-key
 .beads/proxieddb/
 *.gate.lock*
+
+# Local database dumps
+data/dump/
