@@ -1,6 +1,0 @@
-# Beads Project Configuration
-# issue_prefix: cbfs
-# default_priority: 2
-# default_type: task
-
-sync.remote: "git+ssh://git@github.com/majorgreys/blackfreedomstudies.org.git"
